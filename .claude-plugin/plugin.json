@@ -1,8 +1,8 @@
 {
   "name": "stateful",
   "displayName": "Stateful",
-  "version": "1.0.0",
-  "description": "Property accounting for landlords with LLCs. Read per-LLC books, rent, and K-1 worksheets. Changes wait for a confirmation preview.",
+  "version": "2.0.0",
+  "description": "Property accounting for landlords with LLCs: books, property sales, bank reconciliation, rent, investors and approval-based accounting workflows.",
   "author": {
     "name": "Stateful",
     "email": "support@withstateful.com",
@@ -16,6 +16,11 @@
   "termsOfServiceUrl": "https://withstateful.com/terms",
   "icon": "./icon.png",
   "license": "MIT",
-  "keywords": ["accounting", "real-estate", "rent", "llc"],
+  "keywords": [
+    "accounting",
+    "real-estate",
+    "rent",
+    "llc"
+  ],
   "mcpServers": "./.mcp.json"
 }

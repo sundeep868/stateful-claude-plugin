@@ -1,7 +1,7 @@
 {
   "name": "stateful",
   "description": "Property accounting skills and the Stateful connector for Claude Code.",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "owner": {
     "name": "Stateful",
     "email": "support@withstateful.com",
@@ -11,7 +11,7 @@
     {
       "name": "stateful",
       "source": ".",
-      "description": "Property accounting for landlords with LLCs. Read per-LLC books, rent, and K-1 worksheets. Changes wait for a confirmation preview."
+      "description": "Property accounting for landlords with LLCs: books, property sales, bank reconciliation, rent, investors and approval-based accounting workflows."
     }
   ]
 }
