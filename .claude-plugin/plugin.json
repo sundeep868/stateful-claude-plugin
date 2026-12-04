@@ -1,10 +1,10 @@
 {
   "name": "stateful-app",
   "displayName": "Stateful App",
-  "version": "2.0.2",
+  "version": "2.0.3",
   "description": "Property accounting for landlords, flippers, builders and developers: books, project costs, sales and investor reports, with approval before saving.",
   "author": {
-    "name": "Stateful",
+    "name": "withstateful.com",
     "email": "support@withstateful.com",
     "url": "https://withstateful.com"
   },
