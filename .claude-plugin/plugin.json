@@ -1,7 +1,7 @@
 {
   "name": "stateful",
   "displayName": "Stateful",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "Property accounting for landlords with LLCs: books, property sales, bank reconciliation, rent, investors and approval-based accounting workflows.",
   "author": {
     "name": "Stateful",
