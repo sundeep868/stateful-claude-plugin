@@ -32,7 +32,7 @@ If tools are unavailable, help prepare the setup checklist and explain the conne
 ## Connect
 
 1. In ChatGPT: click Plugins, search for Stateful, click Connect, and follow the prompts. Do not ask them to paste a server URL or turn on developer mode.
-2. In Claude: use the Stateful directory entry when available, or open Connectors and choose Add custom connector with `https://withstateful.com/mcp`. In Claude Code, install `stateful@stateful` from the `sundeep868/stateful-claude-plugin` marketplace and follow its authentication prompts. Then open a chat and ask Claude to use Stateful.
+2. In Claude: use the Stateful App directory entry when available, or open Connectors and choose Add custom connector with `https://withstateful.com/mcp`. In Claude Code, install `stateful-app@stateful` from the `sundeep868/stateful-claude-plugin` marketplace and follow its authentication prompts. Then open a chat and ask Claude to use Stateful.
 3. Stateful will ask them to authorize a small set of tools the first time they use it. Do not tell them to allow-list individual tools, and do not walk them through a two-factor code.
 4. If they have more than one workspace, they connect again for each one. Do not assume a second workspace is available on this connection.
 5. Other assistants use the same OAuth MCP address, `https://withstateful.com/mcp`, if their current connector options support it. Muse's directory listing is pending. Do not invent setup steps, approval status or a working connection. Point them at https://withstateful.com/connectors for the server details.
