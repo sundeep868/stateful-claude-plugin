@@ -11,7 +11,7 @@
     {
       "name": "stateful",
       "source": ".",
-      "description": "Property accounting for landlords with LLCs: books, property sales, bank reconciliation, rent, investors and approval-based accounting workflows."
+      "description": "Property accounting for landlords, flippers, builders and developers: books, project costs, sales and investor reports, with approval before saving."
     }
   ]
 }

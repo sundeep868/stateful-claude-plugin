@@ -2,7 +2,7 @@
   "name": "stateful",
   "displayName": "Stateful",
   "version": "2.0.1",
-  "description": "Property accounting for landlords with LLCs: books, property sales, bank reconciliation, rent, investors and approval-based accounting workflows.",
+  "description": "Property accounting for landlords, flippers, builders and developers: books, project costs, sales and investor reports, with approval before saving.",
   "author": {
     "name": "Stateful",
     "email": "support@withstateful.com",

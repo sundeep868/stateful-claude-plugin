@@ -1,6 +1,6 @@
 # Stateful for Claude
 
-Stateful is property accounting for landlords who keep a separate set of books for each LLC. This plugin connects Claude to one Stateful workspace through the remote MCP server at https://withstateful.com/mcp.
+Stateful brings property management, accounting and investor reporting together for landlords, flippers, builders and developers. Keep separate books for LLCs or individual owners and track each property’s costs. This plugin connects Claude to one Stateful workspace through the remote MCP server at https://withstateful.com/mcp.
 
 Version 2.0.1 connects to Stateful's 92-tool accounting release. Claude can inspect full journal lines, the general ledger, trial balance, financial statements, paginated bank transactions, property GL basis, documents, leases, reconciliation and investor reports.
 
@@ -33,7 +33,7 @@ Sign in with your Stateful account and choose one workspace. One connection is o
 
 ## Skills
 
-- `get-started` guides new or returning users through secure account setup, connection, workspace discovery, approval and verification. Ask Claude: “Help me get started with Stateful and prepare my LLC property books.” Account creation, verification, billing and bank authentication stay in Stateful; return to the same chat to continue.
+- `get-started` guides new or returning users through secure account setup, connection, workspace discovery, approval and verification. Ask Claude: “Help me set up Stateful for my properties, accounting and investor reports.” Account creation, verification, billing and bank authentication stay in Stateful; return to the same chat to continue.
 - `monthly-close` reads the month's profit and loss, balance sheet, cash flow, and items still in review.
 - `rent-check` reads the rent roll and outstanding rent, and records a ledger payment only after you confirm.
 - `k1-prep` reads capital accounts and the K-1 worksheet for one LLC and tax year.
@@ -44,6 +44,8 @@ The onboarding guide is generated in the [Stateful application repository](https
 
 Questions and confirmed writes go to the Stateful workspace you connect. The privacy policy is https://withstateful.com/privacy. The terms are https://withstateful.com/terms. Write support@withstateful.com or use https://withstateful.com/support. Do not send sign-in codes or bank login details.
 
-Current subscription details are at https://withstateful.com/pricing.
+Start free with up to 2 doors and 2 entities, with no card required. AI connections require Investor ($15/month or $144/year, up to 20 doors and 3 entities), Enterprise ($100/month, unlimited doors and entities) or an eligible existing plan. Current pricing and workspace eligibility at https://withstateful.com/pricing take precedence. Invited investors do not need another paid plan to view shared reports.
+
+For a potential deal, the free flip and investment-memo tools at https://withstateful.com/try do not require a paid workspace. Try one complete analysis as a guest; sign in to save and keep using both tools. These web tools do not post to the books and are not exposed through MCP. Claude can help plan setup before a connector is available.
 
 ![Stateful](./icon.png)
