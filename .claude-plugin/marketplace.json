@@ -1,7 +1,7 @@
 {
   "name": "stateful",
   "description": "Property accounting skills and the Stateful connector for Claude Code.",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "owner": {
     "name": "Stateful",
     "email": "support@withstateful.com",
@@ -9,7 +9,7 @@
   },
   "plugins": [
     {
-      "name": "stateful",
+      "name": "stateful-app",
       "source": ".",
       "description": "Property accounting for landlords, flippers, builders and developers: books, project costs, sales and investor reports, with approval before saving."
     }

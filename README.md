@@ -1,8 +1,8 @@
-# Stateful for Claude
+# Stateful App for Claude
 
 Stateful brings property management, accounting and investor reporting together for landlords, flippers, builders and developers. Keep separate books for LLCs or individual owners and track each property’s costs. This plugin connects Claude to one Stateful workspace through the remote MCP server at https://withstateful.com/mcp.
 
-Version 2.0.1 connects to Stateful's 92-tool accounting release. Claude can inspect full journal lines, the general ledger, trial balance, financial statements, paginated bank transactions, property GL basis, documents, leases, reconciliation and investor reports.
+Version 2.0.2 connects to Stateful's 92-tool accounting release. Claude can inspect full journal lines, the general ledger, trial balance, financial statements, paginated bank transactions, property GL basis, documents, leases, reconciliation and investor reports.
 
 Supported preview and commit workflows cover the chart of accounts, acquisitions and sales, transaction coding/posting, reconciliation, fixed assets and depreciation, rental accounting, vendors and invoices, partner capital, period close and workspace permissions. Review the complete preview and explicitly approve before saving. Atomic batches and durable operation receipts protect retries. Posted journal history stays immutable; supported corrections are auditable.
 
@@ -26,10 +26,12 @@ In Claude Code, add this marketplace and install the plugin:
 
 ```text
 /plugin marketplace add sundeep868/stateful-claude-plugin
-/plugin install stateful@stateful
+/plugin install stateful-app@stateful
 ```
 
 Sign in with your Stateful account and choose one workspace. One connection is one workspace. Connect again to use another. There is no client secret to paste. Claude registers itself and sends you to Stateful.
+
+The Claude plugin is named **Stateful App** (`stateful-app`) to distinguish it from unrelated plugins. The marketplace remains `stateful`; the server endpoint and workspace authorization are unchanged. Existing users of the earlier `stateful` plugin entry should install the new entry explicitly. Directory review and publication are separate from this source release.
 
 ## Skills
 
