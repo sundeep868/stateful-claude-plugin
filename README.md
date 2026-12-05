@@ -2,7 +2,7 @@
 
 Stateful brings property management, accounting and investor reporting together for landlords, flippers, builders and developers. Keep separate books for LLCs or individual owners and track each property’s costs. This plugin connects Claude to one Stateful workspace through the remote MCP server at https://withstateful.com/mcp.
 
-Version 2.0.3 connects to Stateful's 92-tool accounting release. Claude can inspect full journal lines, the general ledger, trial balance, financial statements, paginated bank transactions, property GL basis, documents, leases, reconciliation and investor reports.
+Version 2.1.0 is prepared for Stateful's 110-tool cash-accounting and secure-onboarding candidate. Source version is not evidence of deployment or directory approval. Claude can inspect full journal lines, the general ledger, trial balance, financial statements, paginated bank transactions, property GL basis, documents, leases, reconciliation and investor reports.
 
 Supported preview and commit workflows cover the chart of accounts, acquisitions and sales, transaction coding/posting, reconciliation, fixed assets and depreciation, rental accounting, vendors and invoices, partner capital, period close and workspace permissions. Review the complete preview and explicitly approve before saving. Atomic batches and durable operation receipts protect retries. Posted journal history stays immutable; supported corrections are auditable.
 
@@ -46,7 +46,7 @@ The onboarding guide is generated in the [Stateful application repository](https
 
 Questions and confirmed writes go to the Stateful workspace you connect. The privacy policy is https://withstateful.com/privacy. The terms are https://withstateful.com/terms. Write support@withstateful.com or use https://withstateful.com/support. Do not send sign-in codes or bank login details.
 
-Start free with up to 2 doors and 2 entities, with no card required. AI connections require Investor ($15/month or $144/year, up to 20 doors and 3 entities), Enterprise ($100/month, unlimited doors and entities) or an eligible existing plan. Current pricing and workspace eligibility at https://withstateful.com/pricing take precedence. Invited investors do not need another paid plan to view shared reports.
+Start free with up to 2 doors and 2 entities, with no card required. Free includes chat accounting within those existing limits. Larger workspaces can use the existing Investor or Enterprise plans through owner-approved hosted checkout. Current pricing and workspace eligibility at https://withstateful.com/pricing take precedence. Invited investors do not need another paid plan to view shared reports.
 
 For a potential deal, the free flip and investment-memo tools at https://withstateful.com/try do not require a paid workspace. Try one complete analysis as a guest; sign in to save and keep using both tools. These web tools do not post to the books and are not exposed through MCP. Claude can help plan setup before a connector is available.
 
